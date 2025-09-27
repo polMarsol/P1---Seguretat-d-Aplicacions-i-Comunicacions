@@ -1,0 +1,24 @@
+el metode kasiski en criptoanalisi tambe conegut com a examen de kasiski o prova de
+kasiski es un metode per atacar els xifratges de substitucio polialfabetica com el
+xifratge de vigenere
+aquest metode deu el seu nom a loficial prussia friedrich kasiski que el va publicar el
+1863 pero sembla haver estat descobert de manera independent per charles babbage ja el
+1846
+en els xifratges de substitucio polialfabetics on els alfabets de substitucio es trien
+mitjaneant lus d’una paraula clau lexamen de kasiski permet a un criptoanalista deduir la
+longitud de la paraula clau
+un cop descoberta la longitud de la paraula clau el criptoanalista alinea el text xifrat en
+n columnes on n es la longitud de la paraula clau
+aleshores cada columna es pot tractar com el text xifrat dun xifrat de substituciq
+monoalfabftica
+com a tal cada columna pot ser atacada amb analisi de frequencia de la mateixa manera
+quan sha utilitzat una maquina de xifratge de corrent de rotor aquest metode pot permetre deduir la longitud dels rotors individuals
+kasiski es va adonar de lexistencia de paraules repetides en el text xifrat el que significa
+gairebe amb tota probabilitat que aquestes paraules no nomes eren la mateixa abans
+del xifrat sino que a mes la clau coincidia en la mateixa posicio en les dues ocurrencies
+sabent llavors que la distancia entre paraules repetides es multiple de la longitud de
+la clau era questio de cercar diferents paraules que es repetissin i trobar el seu maxim
+comu divisor per daquesta manera trobar un multiple proper a la longitud de la clau
+la longitud de la clau sera aquest nombre o algun factor primer daquest
+un cop descoberta la longitud de la clau amb que es va xifrar el document nomes cal
+dividir el text en blocs de la mateixa mida que la longitud de la clau i aplicar el metode estadistic tradicional del xifratge de cesar
